@@ -1,6 +1,6 @@
 # Γ(1/n) 的超越性 · Lean 4 形式化证明
 
-对任意整数 $n\ge 2$，实数 $\Gamma(1/n)$ 在 $\mathbb Q$ 上超越。换句话说，它不是任何非零有理系数多项式的根。
+对任意整数 $n\ge 2$，实数 $\Gamma(1/n)$ 在 $\mathbb Q$ 上超越。
 
 [主证明](GammaReciprocal.lean) · [上游定理的直接推论](EarlierProof.lean) · [扩展结论](QuarterConsequences.lean) · [核验入口](Check.lean)
 
